@@ -1,3 +1,5 @@
+package leetcodeProb;
+
 import java.util.*;
 
 public class IntersectionTwoArray {

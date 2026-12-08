@@ -1,3 +1,5 @@
+package leetcodeProb;
+
 import java.util.HashMap;
 
 public class RansomNote {
